@@ -1,0 +1,17 @@
+{
+  "name": "EDUNLS AI - Trợ lý giáo viên tiểu học",
+  "short_name": "Edunls AI",
+  "description": "Nền tảng trợ lý AI thông minh dành riêng cho giáo viên tiểu học lớp 1–5: Soạn giáo án Công văn 2345, Tích hợp năng lực số, Tạo đề thi và ma trận Thông tư 27, Phân tích ảnh SGK, Tạo bài giảng PowerPoint và Kho học liệu số.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBB6",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "/assets/aistudio/image_f70134a5.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

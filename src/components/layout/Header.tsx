@@ -4,6 +4,7 @@ import {
   Award,
   Filter,
   Menu,
+  Smartphone,
 } from 'lucide-react';
 import { TabType, GradeLevel } from '../../types';
 
@@ -13,6 +14,7 @@ interface HeaderProps {
   setSelectedGrade: (grade: GradeLevel | null) => void;
   onOpenCvModal: () => void;
   onOpenMobileMenu: () => void;
+  onOpenInstallModal: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -21,6 +23,7 @@ export const Header: React.FC<HeaderProps> = ({
   setSelectedGrade,
   onOpenCvModal,
   onOpenMobileMenu,
+  onOpenInstallModal,
 }) => {
   const getTabTitle = (tab: TabType) => {
     switch (tab) {
@@ -68,6 +71,16 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Action buttons */}
       <div className="flex items-center gap-2 shrink-0 ml-3">
+        <button
+          onClick={onOpenInstallModal}
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-emerald-950 bg-gradient-to-r from-lime-200 to-emerald-200 border border-emerald-300 rounded-xl hover:from-lime-300 hover:to-emerald-300 transition-colors cursor-pointer whitespace-nowrap shrink-0 shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
+          title="Cài đặt ứng dụng lên màn hình chính điện thoại iOS / Android"
+        >
+          <Smartphone className="w-3.5 h-3.5 text-emerald-800" />
+          <span className="hidden sm:inline">Cài đặt App iOS/Android</span>
+          <span className="sm:hidden">Cài App</span>
+        </button>
+
         <button
           onClick={onOpenCvModal}
           className="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-emerald-900 bg-emerald-50/90 border border-[#bde0b1] rounded-xl hover:bg-emerald-100 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"

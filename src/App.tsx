@@ -3,6 +3,7 @@ import { TabType, GradeLevel } from './types';
 import { Sidebar } from './components/layout/Sidebar';
 import { Header } from './components/layout/Header';
 import { CvModal } from './components/common/CvModal';
+import { InstallAppModal } from './components/common/InstallAppModal';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import meadowBackdropImg from './assets/images/meadow_backdrop_1795087646434.jpg';
 
@@ -16,6 +17,7 @@ export default function App() {
   const [sidebarCollapsed, setSidebarCollapsed] = useState<boolean>(false);
   const [isMobileOpen, setIsMobileOpen] = useState<boolean>(false);
   const [isCvModalOpen, setIsCvModalOpen] = useState<boolean>(false);
+  const [isInstallModalOpen, setIsInstallModalOpen] = useState<boolean>(false);
   const [hasAiKey, setHasAiKey] = useState<boolean>(false);
 
   // Check server status
@@ -95,6 +97,7 @@ export default function App() {
           setSelectedGrade={setSelectedGrade}
           onOpenCvModal={() => setIsCvModalOpen(true)}
           onOpenMobileMenu={() => setIsMobileOpen(true)}
+          onOpenInstallModal={() => setIsInstallModalOpen(true)}
         />
 
         {/* Viewport content */}
@@ -109,6 +112,12 @@ export default function App() {
       <CvModal
         isOpen={isCvModalOpen}
         onClose={() => setIsCvModalOpen(false)}
+      />
+
+      {/* Install App Modal */}
+      <InstallAppModal
+        isOpen={isInstallModalOpen}
+        onClose={() => setIsInstallModalOpen(false)}
       />
     </div>
   );
