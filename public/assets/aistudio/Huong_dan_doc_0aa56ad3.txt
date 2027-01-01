@@ -1,0 +1,13 @@
+BỘ 7 TÀI LIỆU AI KIẾN TẠO BÀI GIẢNG POWERPOINT — 05/12/2026
+
+01: Quy chuẩn và lịch sử thay đổi; thông số đã chốt / chưa xác minh / đề xuất.
+02: Quy trình theo môn và dạng bài, ba bảng liên kết giữ đủ 12 trường mỗi quy trình.
+03: Lỗi đã gặp và rủi ro mới cần phòng tránh.
+04: Đặc tả chức năng, tích hợp, API, lưu trữ, export và dữ liệu.
+05: Cấu trúc dữ liệu chuẩn, provenance, phiên bản, font và hiệu ứng.
+06: Test và nghiệm thu, có phân biệt BLOCKED với PASS.
+07: Prompt hoàn chỉnh để đưa vào Google AI Studio cùng mã nguồn.
+TXT: Bản prompt để sao chép trực tiếp.
+
+Các DOCX là tài liệu kỹ thuật mới, dùng Times New Roman để dễ đọc; yêu cầu VNI-Avo áp dụng văn bản đánh máy trong PowerPoint, không đổi các tài liệu kỹ thuật sang bảng mã VNI.
+Website chưa truy cập được để xác minh mã nguồn. Tài liệu không chứng nhận đã triển khai chức năng. Đã đọc cấu trúc 7 file PPTX cuối; chưa nghiệm thu font và hiệu ứng trong Microsoft PowerPoint thật. Không tự tạo quy định pt, khoảng dòng, quota hay thời gian lưu đã được duyệt.

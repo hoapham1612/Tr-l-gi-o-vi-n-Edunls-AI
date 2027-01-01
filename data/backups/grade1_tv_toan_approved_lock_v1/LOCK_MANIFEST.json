@@ -1,0 +1,65 @@
+{
+  "lockedAt": "2026-11-22T16:25:18.443Z",
+  "status": {
+    "tv1_tap_1": "ĐÃ HOÀN THIỆN – GIỮ NGUYÊN",
+    "tv1_tap_2": "ĐÃ HOÀN THIỆN – GIỮ NGUYÊN",
+    "toan1_tap_1": "ĐÃ HOÀN THIỆN – GIỮ NGUYÊN",
+    "toan1_tap_2": "ĐÃ HOÀN THIỆN – GIỮ NGUYÊN"
+  },
+  "files": [
+    {
+      "path": "server/prompts/tv1AmVanSystemPrompt.ts",
+      "backupFile": "server__prompts__tv1AmVanSystemPrompt.ts.bak",
+      "bytes": 44040,
+      "sha256": "9f08d5ada1982a2753f76c97a1322c39ddb4f6e83dccef011b3850c4f554b637"
+    },
+    {
+      "path": "server/tv1Tap1HanhTrangSo.ts",
+      "backupFile": "server__tv1Tap1HanhTrangSo.ts.bak",
+      "bytes": 56529,
+      "sha256": "5797c71cba81d5cf779d8b32fc982ae00c80a925c5aad3d4eb82566376716626"
+    },
+    {
+      "path": "server/prompts/tv1Tap2SystemPrompt.ts",
+      "backupFile": "server__prompts__tv1Tap2SystemPrompt.ts.bak",
+      "bytes": 34965,
+      "sha256": "fba5ec6e06e158756897063ddc921d7f989717a1cb3c82bbdd0921404bb8eeca"
+    },
+    {
+      "path": "server/tv1Tap2HanhTrangSo.ts",
+      "backupFile": "server__tv1Tap2HanhTrangSo.ts.bak",
+      "bytes": 46968,
+      "sha256": "1345427be0f97e348e601a4f873179950243e9ce3d614a2e68ca0ab8b87d8c2d"
+    },
+    {
+      "path": "src/utils/tv1RhymeLessonHelper.ts",
+      "backupFile": "src__utils__tv1RhymeLessonHelper.ts.bak",
+      "bytes": 20027,
+      "sha256": "ab4fa66153c43e9c87f4a3aae02461cb65c74d4798a5bccc2f03455f213943e7"
+    },
+    {
+      "path": "server/prompts/toan1SystemPrompt.ts",
+      "backupFile": "server__prompts__toan1SystemPrompt.ts.bak",
+      "bytes": 39046,
+      "sha256": "63f83635fb29c2c464df9108eb7833c35bcccacf804c2275baa8ef31e886eb45"
+    },
+    {
+      "path": "server/toan1HanhTrangSo.ts",
+      "backupFile": "server__toan1HanhTrangSo.ts.bak",
+      "bytes": 52848,
+      "sha256": "7d85e1159d5d45fb1a27d5aff5d0e45dcd974e1821c59b9e598c643d16a6a66f"
+    },
+    {
+      "path": "server/rules/toan1Rules.ts",
+      "backupFile": "server__rules__toan1Rules.ts.bak",
+      "bytes": 463,
+      "sha256": "96c99195c1d243e34c748042e9bf56a144fe419df4de269433a8e5d4df8d0c43"
+    },
+    {
+      "path": "src/config/toan1Rules.ts",
+      "backupFile": "src__config__toan1Rules.ts.bak",
+      "bytes": 27330,
+      "sha256": "df665d68ecc7aee3cc13768ed09596badc337007c442ddbf9bc96ac2560db5c5"
+    }
+  ]
+}

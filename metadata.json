@@ -1,0 +1,8 @@
+{
+  "name": "EDUNLS AI – TRỢ LÝ GIÁO VIÊN TIỂU HỌC.",
+  "description": "Nền tảng trợ lý AI thông minh dành riêng cho giáo viên tiểu học lớp 1–5: Soạn giáo án Công văn 2345, Tích hợp năng lực số, Tạo đề thi và ma trận Thông tư 27, Phân tích ảnh SGK, Tạo bài giảng PowerPoint và Kho học liệu số.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

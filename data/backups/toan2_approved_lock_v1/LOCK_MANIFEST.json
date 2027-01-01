@@ -1,0 +1,31 @@
+{
+  "lockedAt": "2026-11-23T16:30:38.065Z",
+  "status": "ĐÃ HOÀN THIỆN – ĐÃ CHỐT & KHÓA BẢO VỆ – GIỮ NGUYÊN",
+  "protectedSubject": "Toán lớp 2 (Tập 1 và Tập 2 – Kết nối tri thức với cuộc sống)",
+  "officialSources": {
+    "tap1Sgk": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-2-tap-mot-10727",
+    "tap2Sgk": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-2-tap-hai-10728",
+    "sgvCombined": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-2-sach-giao-vien-10850"
+  },
+  "canonicalActivityRule": "4 tên hoạt động chính chuẩn Công văn 2345 (Mở đầu → Hình thành kiến thức mới → Luyện tập, thực hành → Vận dụng, trải nghiệm), mỗi gạch đầu dòng (- Bước, - GV, - HS, - GV chốt) tách 1 dòng riêng biệt, mỗi bài tập SGK tách riêng và đa dạng hình thức tổ chức (bảng con, vở ô li, phiếu bài tập, trò chơi học tập & thi đua), có - GV chốt: sau từng hoạt động & bài tập độc lập, xuất Word 13pt A4 ngắt trang sau mỗi tiết.",
+  "files": [
+    {
+      "path": "server/prompts/toan2SystemPrompt.ts",
+      "backupFile": "server__prompts__toan2SystemPrompt.ts.bak",
+      "bytes": 81760,
+      "sha256": "2bf02d9ac7e55ed8c69f99fb015646b656030e19032ce630752f94dc8564312a"
+    },
+    {
+      "path": "server/rules/toan2Rules.ts",
+      "backupFile": "server__rules__toan2Rules.ts.bak",
+      "bytes": 401,
+      "sha256": "cfd645ba193600105801e99c5293ad78586f6dd7b4e967c9221d6cb536bb4374"
+    },
+    {
+      "path": "src/config/toan2Rules.ts",
+      "backupFile": "src__config__toan2Rules.ts.bak",
+      "bytes": 12429,
+      "sha256": "c597249b92998c013505a3bd4968a70aaa2f9749093ec91b27f1b57ef22c4007"
+    }
+  ]
+}

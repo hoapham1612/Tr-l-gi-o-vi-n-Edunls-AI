@@ -1,0 +1,266 @@
+{
+  "TOAN1_KNTT_T2_B21": {
+    "lessonId": "TOAN1_KNTT_T2_B21",
+    "lessonNumber": 21,
+    "title": "Bài 21: Số có hai chữ số",
+    "volume": "tap_2",
+    "themeNumber": 6,
+    "themeName": "Chủ đề 6: Các số đến 100",
+    "week": null,
+    "periodsCount": null,
+    "sgkPageRange": "Trang 5 – 14",
+    "sgvPageRange": null,
+    "coreKnowledge": [],
+    "exercises": [
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 5 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Biết mỗi có 10 quả cà chua. Tìm số thích hợp (theo mẫu)."
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 5 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 3",
+        "pageNote": "Toán lớp 1 trang 5 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Số?",
+        "answerOrMethod": "Toán lớp 1 trang 6 Luyện tập"
+      },
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 6 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 6 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Quan sát tranh rồi trả lời:",
+        "answerOrMethod": "Trên bàn có: a) Mấy cái kẹo? b) Mấy gói quà? c) Mấy bông hoa?"
+      },
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 8, 9 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 8, 9 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Tìm nhà cho chim cánh cụt.",
+        "answerOrMethod": "10: Mười 20: Hai mươi 30: Ba mươi"
+      },
+      {
+        "label": "Bài 3",
+        "pageNote": "Toán lớp 1 trang 8, 9 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Biết mỗi cây có 10 quả. Tìm số thích hợp (theo mẫu)."
+      },
+      {
+        "label": "Bài 4",
+        "pageNote": "Toán lớp 1 trang 8, 9 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Biết mỗi túi có 10 quả cà chua. Tìm số quả cà chua trên mỗi hàng (theo mẫu):",
+        "answerOrMethod": "Toán lớp 1 trang 10, 11 Hoạt động"
+      },
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 10, 11 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 10, 11 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 3",
+        "pageNote": "Toán lớp 1 trang 10, 11 Hoạt động",
+        "sectionType": "hoat_dong",
+        "promptText": "Tìm cách đọc số ghi trên mỗi con chim cánh cụt.",
+        "answerOrMethod": "50: Năm mươi 99: Chín mươi chín 15: Mười lăm"
+      },
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 12, 13 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 12, 13 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 3",
+        "pageNote": "Toán lớp 1 trang 12, 13 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Tìm hình thích hợp với chim cánh cụt và ô chữ:"
+      },
+      {
+        "label": "Bài 4",
+        "pageNote": "Toán lớp 1 trang 12, 13 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Quan sát tranh:",
+        "answerOrMethod": "a) Tìm các số có một chữ số. b) Tìm các số tròn chục. a) Các số có một chữ số là: 1; 2; 8"
+      },
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 14 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 14 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?",
+        "answerOrMethod": "… gồm 3 chục và 7 đơn vị 46 gồm … chục và … đơn vị … gồm 5 chục và 0 đơn vị 72 gồm … chục và … đơn vị"
+      }
+    ],
+    "verifiedVisuals": [],
+    "answersAndMethods": [
+      "Bài 3: Toán lớp 1 trang 6 Luyện tập",
+      "Bài 2: Trên bàn có: a) Mấy cái kẹo? b) Mấy gói quà? c) Mấy bông hoa?",
+      "Bài 2: 10: Mười 20: Hai mươi 30: Ba mươi",
+      "Bài 4: Toán lớp 1 trang 10, 11 Hoạt động",
+      "Bài 3: 50: Năm mươi 99: Chín mươi chín 15: Mười lăm",
+      "Bài 4: a) Tìm các số có một chữ số. b) Tìm các số tròn chục. a) Các số có một chữ số là: 1; 2; 8",
+      "Bài 2: … gồm 3 chục và 7 đơn vị 46 gồm … chục và … đơn vị … gồm 5 chục và 0 đơn vị 72 gồm … chục và … đơn vị"
+    ],
+    "extractedSgkText": "Toán lớp 1 Kết nối tri thức Bài 21: Số có hai chữ số (trang 5)\nVới giải bài tập Toán lớp 1 Bài 21: Số có hai chữ số trang 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 sách Kết nối tri thức hay, chi tiết sẽ giúp học sinh dễ dàng làm bài tập Toán lớp 1 Tập 2.\nGiải VBT Toán lớp 1 Bài 21: Số có hai chữ số\nToán lớp 1 trang 5 Hoạt động\nToán lớp 1 trang 6 Luyện tập\nToán lớp 1 trang 8, 9 Hoạt động\nToán lớp 1 trang 10, 11 Hoạt động\nToán lớp 1 trang 12, 13 Luyện tập\nToán lớp 1 trang 14 Luyện tập\nHọc tốt Bài 21: Số có hai chữ số\nToán lớp 1 Kết nối tri thức Bài 21: Số có hai chữ số (trang 5)\nToán lớp 1 trang 5 Hoạt động\nGiải Toán lớp 1 Tập 2 trang 5 Bài 1: Biết mỗi có 10 quả cà chua. Tìm số thích hợp (theo mẫu).\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 5 Bài 2: Số?\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 5 Bài 3: Số?\nHướng dẫn giải\nToán lớp 1 trang 6 Luyện tập\nGiải Toán lớp 1 Tập 2 trang 6 Bài 1: Số?\nGiải Toán lớp 1 Tập 2 trang 6 Bài 2: Quan sát tranh rồi trả lời:\nTrên bàn có:\na) Mấy cái kẹo?\nb) Mấy gói quà?\nc) Mấy bông hoa?\nHướng dẫn giải\na) 15 cái kẹo\nb) 4 gói quà\nc) 5 bông hoa\nToán lớp 1 trang 8, 9 Hoạt động\nGiải Toán lớp 1 Tập 2 trang 8 Bài 1: Số?\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 8 Bài 2: Tìm nhà cho chim cánh cụt.\nHướng dẫn giải\n10: Mười\n20: Hai mươi\n30: Ba mươi\n40: Bốn mươi\n50: Năm mươi\n60: Sáu mươi\nGiải Toán lớp 1 Tập 2 trang 9 Bài 3: Biết mỗi cây có 10 quả. Tìm số thích hợp (theo mẫu).\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 9 Bài 4: Biết mỗi túi có 10 quả cà chua. Tìm số quả cà chua trên mỗi hàng (theo mẫu):\nHướng dẫn giải\nToán lớp 1 trang 10, 11 Hoạt động",
+    "extractedSgvGuidance": "",
+    "bookUrl": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-tap-hai-408",
+    "sgvUrl": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-sach-giao-vien-436",
+    "verificationStatus": {
+      "sgkVerified": true,
+      "sgvVerified": false,
+      "dataSourceTier": "live_cross_check",
+      "unverifiedItems": [
+        "SGV Toán 1 (nguồn 436 trên Hành Trang Số yêu cầu truy cập trực tiếp/bản nội bộ) chưa được tải lên kho EduNLS",
+        "Số tiết PPCT và trang SGV chính xác cần đối chiếu từ SGV Toán 1 (436)",
+        "Hình ảnh minh họa gốc trong SGK chưa trích xuất trực tiếp từ file sách"
+      ],
+      "checkedAt": "2026-11-22T15:48:28.383Z",
+      "groundedSources": [
+        {
+          "title": "Toán 1 – Tập 2 (Kết nối tri thức với cuộc sống – NXBGDVN)",
+          "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-tap-hai-408"
+        },
+        {
+          "title": "Toán 1 – Sách giáo viên dùng chung Tập 1 & Tập 2 (Kết nối tri thức với cuộc sống – NXBGDVN)",
+          "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-sach-giao-vien-436"
+        },
+        {
+          "title": "Đối chiếu bài tập SGK Bài 21: Số có hai chữ số (Kết nối tri thức)",
+          "uri": "https://www.vietjack.com/toan-1-ket-noi/bai-21-so-co-hai-chu-so.jsp"
+        }
+      ]
+    }
+  },
+  "TOAN1_KNTT_T2_B24": {
+    "lessonId": "TOAN1_KNTT_T2_B24",
+    "lessonNumber": 24,
+    "title": "Bài 24: Luyện tập chung",
+    "volume": "tap_2",
+    "themeNumber": 6,
+    "themeName": "Chủ đề 6: Các số đến 100",
+    "week": null,
+    "periodsCount": null,
+    "sgkPageRange": "Trang 24 – 27",
+    "sgvPageRange": null,
+    "coreKnowledge": [],
+    "exercises": [
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 24, 25 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 2",
+        "pageNote": "Toán lớp 1 trang 24, 25 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 3",
+        "pageNote": "Toán lớp 1 trang 24, 25 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Tìm số thích hợp với mỗi ngôi sao.",
+        "answerOrMethod": "Mười hai: 12 Mười hai: 14 Mười một: 11"
+      },
+      {
+        "label": "Bài 4",
+        "pageNote": "Toán lớp 1 trang 24, 25 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Em hãy giúp Việt tìm số thích hợp cho mỗi mảnh ghép (theo mẫu)."
+      },
+      {
+        "label": "Bài 1",
+        "pageNote": "Toán lớp 1 trang 26, 27 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Số?"
+      },
+      {
+        "label": "Bài 3",
+        "pageNote": "Toán lớp 1 trang 26, 27 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Tìm số lớn nhất, số bé nhất trong các số sau:",
+        "answerOrMethod": "31, 35, 40 So sánh ba số 31, 35, 40: 31 < 35 < 40 Số bé nhất là 31. Số lớn nhất là 40. Giải Toán lớp 1 Tập 2 trang 27 Bài 4: Chú mèo nghịch ngợm làm rách rèm. Tìm miếng rèm bị rách đó."
+      },
+      {
+        "label": "Bài 5",
+        "pageNote": "Toán lớp 1 trang 26, 27 Luyện tập",
+        "sectionType": "luyen_tap",
+        "promptText": "Em hãy giúp các bạn côn trùng lập các số có hai chữ số bằng cách sử dụng các tấm thẻ trên bàn.",
+        "answerOrMethod": "Chọn hàng chục là 8 ta được các số có hai chữ số là: 83; 87 Chọn hàng chục là 3 ta được các số có hai chữ số là: 37; 38 Chọn hàng chục là 7 ta được các số có hai chữ số là: 78; 73"
+      }
+    ],
+    "verifiedVisuals": [],
+    "answersAndMethods": [
+      "Bài 3: Mười hai: 12 Mười hai: 14 Mười một: 11",
+      "Bài 3: 31, 35, 40 So sánh ba số 31, 35, 40: 31 < 35 < 40 Số bé nhất là 31. Số lớn nhất là 40. Giải Toán lớp 1 Tập 2 trang 27 Bài 4: Chú mèo nghịch ngợm làm rách rèm. Tìm miếng rèm bị rách đó.",
+      "Bài 5: Chọn hàng chục là 8 ta được các số có hai chữ số là: 83; 87 Chọn hàng chục là 3 ta được các số có hai chữ số là: 37; 38 Chọn hàng chục là 7 ta được các số có hai chữ số là: 78; 73"
+    ],
+    "extractedSgkText": "Toán lớp 1 Kết nối tri thức Bài 24: Luyện tập chung (trang 24)\nVới giải bài tập Toán lớp 1 Bài 24: Luyện tập chung trang 24, 25, 26, 27 sách Kết nối tri thức hay, chi tiết sẽ giúp học sinh dễ dàng làm bài tập Toán lớp 1 Tập 2.\nGiải VBT Toán lớp 1 Bài 24: Luyện tập chung\nToán lớp 1 trang 24, 25 Luyện tập\nToán lớp 1 trang 26, 27 Luyện tập\nHọc tốt Bài 24: Luyện tập chung\nToán lớp 1 Kết nối tri thức Bài 24: Luyện tập chung (trang 24)\nToán lớp 1 trang 24, 25 Luyện tập\nGiải Toán lớp 1 Tập 2 trang 24 Bài 1: Số?\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 24 Bài 2: Số?\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 24 Bài 3: Tìm số thích hợp với mỗi ngôi sao.\nHướng dẫn giải\nMười hai: 12\nMười hai: 14\nMười một: 11\nMười lăm: 15\nMười chín: 19\nGiải Toán lớp 1 Tập 2 trang 25 Bài 4: Em hãy giúp Việt tìm số thích hợp cho mỗi mảnh ghép (theo mẫu).\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 25 Bài 5:\na) Hình nào có 19 ô vuông?\nb) Hình nào có ít ô vuông nhất?\nHướng dẫn giải\nQuan sát hình vẽ, em đếm được:\nHình A có 20 ô vuông.\nHình B có 6 ô vuông.\nHình C có 19 ô vuông.\nHình D có 11 ô vuông.\nToán lớp 1 trang 26, 27 Luyện tập\nGiải Toán lớp 1 Tập 2 trang 26 Bài 1: Số?\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 26 Bài 2:\na) Tìm số lớn hơn trong mỗi cặp.\nb) Tìm số bé hơn trong mỗi cặp.\nHướng dẫn giải\nGiải Toán lớp 1 Tập 2 trang 26 Bài 3: Tìm số lớn nhất, số bé nhất trong các số sau:\n31, 35, 40\nHướng dẫn giải\nSo sánh ba số 31, 35, 40: 31 < 35 < 40 Số bé nhất là 31. Số lớn nhất là 40. Giải Toán lớp 1 Tập 2 trang 27 Bài 4: Chú mèo nghịch ngợm làm rách rèm. Tìm miếng rèm bị rách đó.\nHướng dẫn giải\nCác số được viết theo thứ tự từ 1 đến 49.\nChọn C.\nGiải Toán lớp 1 Tập 2 trang 27 Bài 5: Em hãy giúp các bạn côn trùng lập các số có hai chữ số bằng cách sử dụng các tấm thẻ trên bàn.",
+    "extractedSgvGuidance": "",
+    "bookUrl": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-tap-hai-408",
+    "sgvUrl": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-sach-giao-vien-436",
+    "verificationStatus": {
+      "sgkVerified": true,
+      "sgvVerified": false,
+      "dataSourceTier": "live_cross_check",
+      "unverifiedItems": [
+        "SGV Toán 1 (nguồn 436 trên Hành Trang Số yêu cầu truy cập trực tiếp/bản nội bộ) chưa được tải lên kho EduNLS",
+        "Số tiết PPCT và trang SGV chính xác cần đối chiếu từ SGV Toán 1 (436)",
+        "Hình ảnh minh họa gốc trong SGK chưa trích xuất trực tiếp từ file sách"
+      ],
+      "checkedAt": "2026-11-22T16:00:41.948Z",
+      "groundedSources": [
+        {
+          "title": "Toán 1 – Tập 2 (Kết nối tri thức với cuộc sống – NXBGDVN)",
+          "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-tap-hai-408"
+        },
+        {
+          "title": "Toán 1 – Sách giáo viên dùng chung Tập 1 & Tập 2 (Kết nối tri thức với cuộc sống – NXBGDVN)",
+          "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-1-sach-giao-vien-436"
+        },
+        {
+          "title": "Đối chiếu bài tập SGK Bài 24: Luyện tập chung (Kết nối tri thức)",
+          "uri": "https://www.vietjack.com/toan-1-ket-noi/bai-24-luyen-tap-chung.jsp"
+        }
+      ]
+    }
+  }
+}

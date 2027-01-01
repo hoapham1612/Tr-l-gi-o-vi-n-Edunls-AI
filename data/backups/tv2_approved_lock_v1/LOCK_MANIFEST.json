@@ -1,0 +1,32 @@
+{
+  "lockedAt": "2026-11-22T19:28:44.857Z",
+  "status": "ĐÃ HOÀN THIỆN – ĐÃ CHỐT & KHÓA BẢO VỆ – GIỮ NGUYÊN",
+  "protectedSubject": "Tiếng Việt lớp 2 (Tập 1 và Tập 2 – Kết nối tri thức với cuộc sống)",
+  "officialSources": {
+    "tap1Sgk": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-2-tap-mot-10752",
+    "tap2Sgk": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-2-tap-hai-10753",
+    "tap1Sgv": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-2-tap-mot-sach-giao-vien-10848",
+    "tap2Sgv": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-2-tap-hai-sach-giao-vien-10849"
+  },
+  "canonicalActivityRule": "4 tên hoạt động chính chuẩn (Mở đầu → Hình thành kiến thức mới → Luyện tập, thực hành → Vận dụng, trải nghiệm), đánh số liên tục từ 1 trong mỗi tiết (35 phút/tiết), Tiết đọc 2 có thi đọc phân vai/thể hiện cảm xúc, có - GV chốt: sau từng hoạt động & bài tập độc lập, xuất Word 13pt A4 ngắt trang sau mỗi tiết và duy nhất 1 mục IV. ĐIỀU CHỈNH SAU BÀI DẠY (3 dòng chấm).",
+  "files": [
+    {
+      "path": "server/prompts/tv2SystemPrompt.ts",
+      "backupFile": "server__prompts__tv2SystemPrompt.ts.bak",
+      "bytes": 68556,
+      "sha256": "707c03f5b99962ba9de329089c04e18f8c3e88edda7580cefe68321547fb51ce"
+    },
+    {
+      "path": "server/rules/tv2Rules.ts",
+      "backupFile": "server__rules__tv2Rules.ts.bak",
+      "bytes": 456,
+      "sha256": "1bb6a634bddd77dc9d61d96189eb20bf450ce6a83c5dda9d69027645405a13f2"
+    },
+    {
+      "path": "src/config/tv2Rules.ts",
+      "backupFile": "src__config__tv2Rules.ts.bak",
+      "bytes": 42648,
+      "sha256": "a02332ded7e083a08fcb0e80b021919076f2a7773a43ab2969f2b8412d44873f"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "lockedAt": "2026-11-22T17:37:58.263Z",
+  "status": "ĐÃ HOÀN THIỆN – ĐÃ CHỐT & KHÓA BẢO VỆ – GIỮ NGUYÊN",
+  "protectedSubjects": [
+    "Đạo đức lớp 1",
+    "Tự nhiên và Xã hội lớp 1",
+    "Âm nhạc lớp 1",
+    "Mĩ thuật lớp 1",
+    "Giáo dục thể chất lớp 1"
+  ],
+  "canonicalActivityRule": "4 tên hoạt động chính chuẩn (Mở đầu → Hình thành kiến thức mới → Luyện tập, thực hành → Vận dụng, trải nghiệm), đánh số liên tục từ 1, kèm - GV chốt: sau từng hoạt động và nhiệm vụ độc lập",
+  "files": [
+    {
+      "path": "server/prompts/grade1FiveSubjectsSystemPrompt.ts",
+      "backupFile": "server__prompts__grade1FiveSubjectsSystemPrompt.ts.bak",
+      "bytes": 52914,
+      "sha256": "9c0fef4f5c30a21d1878556f0704eaa8af83446e05cc41607f80d13e616d82e3"
+    },
+    {
+      "path": "server/grade1FiveSubjectsHanhTrangSo.ts",
+      "backupFile": "server__grade1FiveSubjectsHanhTrangSo.ts.bak",
+      "bytes": 77238,
+      "sha256": "7559d519149eefbc00e2b03056433830d098cbc9ba73bf31769a9566575eee39"
+    }
+  ]
+}

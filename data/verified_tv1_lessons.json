@@ -1,0 +1,251 @@
+{
+  "TV1_KNTT_T1_B23": {
+    "lessonId": "TV1_KNTT_T1_B23",
+    "lessonNum": 23,
+    "lessonTitle": "Bài 23: Th, th, ia",
+    "pageRange": "Trang 58 – 59",
+    "dataSourceTier": "verified_store",
+    "sgkSourceLabel": "SGK Tiếng Việt 1 Tập 1 KNTT (Trang 58 – 59) – Đã xác minh ngữ liệu",
+    "sgvSourceLabel": "Liên kết chính thức SGV Hành Trang Số (ID 434 – yêu cầu đăng nhập trên cổng; đang tham chiếu phương pháp KNTT chuẩn)",
+    "sgkVerified": true,
+    "sgvVerified": false,
+    "verifiedMaterials": {
+      "soundsOrRhymes": [
+        "th",
+        "ia"
+      ],
+      "recognitionPictureDesc": "Tranh vẽ gia đình sum vầy đón Tết Trung thu dưới ánh trăng, trên bàn có mâm cỗ Trung thu (bánh, hoa quả, đèn ông sao), bố mẹ và ông bà chia quà cho các bạn nhỏ.",
+      "recognitionSentence": "Trung thu, bé được chia quà.",
+      "sampleSyllables": [
+        "thu",
+        "chia"
+      ],
+      "readingSyllables": [
+        "thể",
+        "thọ",
+        "thơ",
+        "đĩa",
+        "mía",
+        "thìa"
+      ],
+      "readingWords": [
+        "thủ đô",
+        "lá thư",
+        "thìa đĩa",
+        "lá tía tô"
+      ],
+      "writingContent": "Chữ ghi âm th, vần ia; tiếng thu, chia; từ ngữ thìa đĩa (cỡ vừa trên bảng con và vở tập viết).",
+      "readingPassage": "Bé chia thìa, chia đĩa cho cả nhà. Thìa đĩa to cho bố mẹ. Thìa đĩa nhỏ cho bé.",
+      "speakingListeningTopic": "Cảm ơn",
+      "speakingListeningDesc": "Các tình huống giao tiếp gần gũi của học sinh lớp 1 khi nhận quà, nhận sự giúp đỡ từ ông bà, bố mẹ, thầy cô hoặc bạn bè và biết nói lời cảm ơn lễ phép.",
+      "sgvKeyGuidance": [
+        "Phân biệt rõ chữ ghép th (gồm chữ t đứng trước, chữ h đứng sau) và vần ia (gồm âm i đứng trước, âm a đứng sau).",
+        "Khắc phục lỗi phát âm và chính tả địa phương dễ nhầm: \"thể\" (KHÔNG đọc/viết nhầm thành \"thẻ\"), \"thìa đĩa\" và \"chia đĩa\" (KHÔNG viết nhầm thành \"thìa dĩa\", \"chia dĩa\").",
+        "Khai thác tranh nhận biết tự nhiên: HS quan sát tranh Trung thu -> nói câu nhận biết -> tự dự đoán tiếng chứa âm th và vần ia -> phát hiện âm th, vần ia rồi GV mới chốt tên bài.",
+        "Ở hoạt động Nói và nghe chủ đề \"Cảm ơn\", tổ chức cho HS quan sát tranh, đóng vai nói lời cảm ơn đúng lễ phép trong tình huống cụ thể."
+      ],
+      "lessonSpecificSpellingGuards": [
+        {
+          "wrongPattern": "thìa\\s+dĩa",
+          "flags": "gi",
+          "correctText": "thìa đĩa",
+          "reason": "SGK Bài 23 chuẩn chính tả là \"thìa đĩa\" (không phải \"thìa dĩa\")"
+        },
+        {
+          "wrongPattern": "Thìa\\s+dĩa",
+          "flags": "g",
+          "correctText": "Thìa đĩa",
+          "reason": "SGK Bài 23 chuẩn chính tả là \"Thìa đĩa\" (không phải \"Thìa dĩa\")"
+        },
+        {
+          "wrongPattern": "chia\\s+dĩa",
+          "flags": "gi",
+          "correctText": "chia đĩa",
+          "reason": "SGK Bài 23 chuẩn chính tả là \"chia đĩa\" (không phải \"chia dĩa\")"
+        },
+        {
+          "wrongPattern": "(\\b|[\"'“‘])thẻ([,.;:\\s\"'”’]+(?:thọ|thơ))",
+          "flags": "gi",
+          "correctText": "$1thể$2",
+          "reason": "SGK Bài 23 chuẩn tiếng luyện đọc là \"thể, thọ, thơ\" (không phải \"thẻ\")"
+        },
+        {
+          "wrongPattern": "((?:thọ|thơ)[,.;:\\s]+)[\"'“‘]?thẻ([\"'”’]?)",
+          "flags": "gi",
+          "correctText": "$1thể$2",
+          "reason": "SGK Bài 23 chuẩn tiếng luyện đọc là \"thể, thọ, thơ\" (không phải \"thẻ\")"
+        },
+        {
+          "wrongPattern": "(tiếng\\s+[\"'“‘]?)thẻ([\"'”’]?\\s*(?:\\(|:|có|gồm|chứa))",
+          "flags": "gi",
+          "correctText": "$1thể$2",
+          "reason": "SGK Bài 23 chuẩn tiếng luyện đọc là \"thể\" (không phải \"thẻ\")"
+        },
+        {
+          "wrongPattern": "(th\\s*-\\s*ê\\s*-\\s*thê\\s*-\\s*hỏi\\s*-\\s*)thẻ",
+          "flags": "gi",
+          "correctText": "$1thể",
+          "reason": "Đánh vần tiếng \"thể\": th - ê - thê - hỏi - thể"
+        },
+        {
+          "wrongPattern": "th\\s*-\\s*e\\s*-\\s*the\\s*-\\s*hỏi\\s*-\\s*thẻ",
+          "flags": "gi",
+          "correctText": "th - ê - thê - hỏi - thể",
+          "reason": "SGK Bài 23 là tiếng \"thể\" (th - ê - thê - hỏi - thể), không phải \"thẻ\""
+        }
+      ]
+    },
+    "extractedSgkText": "[NGỮ LIỆU SGK ĐÃ XÁC MINH CHÍNH XÁC 100% – TV1_KNTT_T1_B23 – Bài 23: Th, th, ia (Trang 58–59)]\n- Âm/vần mới: th, ia\n- Tranh nhận biết: Tranh vẽ gia đình sum vầy đón Tết Trung thu dưới ánh trăng, trên bàn có mâm cỗ Trung thu (bánh, hoa quả, đèn ông sao), bố mẹ và ông bà chia quà cho các bạn nhỏ.\n- Câu nhận biết NGUYÊN VĂN: \"Trung thu, bé được chia quà.\"\n- Tiếng mẫu (khóa): thu, chia\n- Các tiếng luyện đọc NGUYÊN VĂN (BẮT BUỘC ĐÚNG 100% CHÍNH TẢ & DẤU THANH): thể, thọ, thơ, đĩa, mía, thìa\n- Các từ ngữ luyện đọc NGUYÊN VĂN (BẮT BUỘC ĐÚNG 100%): thủ đô, lá thư, thìa đĩa, lá tía tô\n- Nội dung viết: Chữ ghi âm th, vần ia; tiếng thu, chia; từ ngữ thìa đĩa (cỡ vừa trên bảng con và vở tập viết).\n- Câu/đoạn văn đọc ứng dụng NGUYÊN VĂN: \"Bé chia thìa, chia đĩa cho cả nhà. Thìa đĩa to cho bố mẹ. Thìa đĩa nhỏ cho bé.\"\n- Chủ đề Nói và nghe: \"Cảm ơn\" (Các tình huống giao tiếp gần gũi của học sinh lớp 1 khi nhận quà, nhận sự giúp đỡ từ ông bà, bố mẹ, thầy cô hoặc bạn bè và biết nói lời cảm ơn lễ phép.)",
+    "extractedSgvGuidance": "- Phân biệt rõ chữ ghép th (gồm chữ t đứng trước, chữ h đứng sau) và vần ia (gồm âm i đứng trước, âm a đứng sau).\n- Khắc phục lỗi phát âm và chính tả địa phương dễ nhầm: \"thể\" (KHÔNG đọc/viết nhầm thành \"thẻ\"), \"thìa đĩa\" và \"chia đĩa\" (KHÔNG viết nhầm thành \"thìa dĩa\", \"chia dĩa\").\n- Khai thác tranh nhận biết tự nhiên: HS quan sát tranh Trung thu -> nói câu nhận biết -> tự dự đoán tiếng chứa âm th và vần ia -> phát hiện âm th, vần ia rồi GV mới chốt tên bài.\n- Ở hoạt động Nói và nghe chủ đề \"Cảm ơn\", tổ chức cho HS quan sát tranh, đóng vai nói lời cảm ơn đúng lễ phép trong tình huống cụ thể.",
+    "verifiedItems": [
+      "Âm/vần mới",
+      "Câu nhận biết SGK",
+      "Tiếng mẫu & tiếng luyện đọc (đã kiểm tra dấu thanh)",
+      "Từ ngữ luyện đọc",
+      "Câu/đoạn đọc ứng dụng",
+      "Chủ đề Nói và nghe"
+    ],
+    "unverifiedItems": [
+      "Cổng Hành Trang Số SGV (434) yêu cầu đăng nhập; tải tệp SGV vào kho nội bộ nếu muốn hệ thống đọc trực tiếp từng trang SGV"
+    ],
+    "groundedSources": [
+      {
+        "title": "Hành Trang Số NXBGD (SGK 409) – Bài 23: Th, th, ia (Trang 58 – 59)",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-409"
+      },
+      {
+        "title": "Hành Trang Số NXBGD (SGV 434) – Sách giáo viên Tiếng Việt 1 Tập 1",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-sach-giao-vien-434"
+      }
+    ],
+    "checkedAt": "2026-11-22T16:48:00.977Z",
+    "dataVersion": "2026.11.2",
+    "reviewStatus": "verified_by_teacher"
+  },
+  "TV1_KNTT_T1_B01": {
+    "lessonId": "TV1_KNTT_T1_B01",
+    "lessonNum": 1,
+    "lessonTitle": "Bài 1: A, a",
+    "pageRange": "Trang 14 – 15",
+    "dataSourceTier": "live_cross_check",
+    "sgkSourceLabel": "Đối chiếu SGK Tiếng Việt 1 Tập 1 KNTT (Trang 14 – 15)",
+    "sgvSourceLabel": "Liên kết SGV Hành Trang Số (434 – yêu cầu đăng nhập để đọc trực tiếp)",
+    "sgkVerified": true,
+    "sgvVerified": false,
+    "extractedSgkText": "[Ngữ liệu SGK đối chiếu: Bài giảng Tiếng Việt 1 (Kết nối tri thức với cuộc sống) - Bài 1: A a]\nBài giảng Tiếng Việt 1 (Kết nối tri thức với cuộc sống) - Bài 1: A a\nBÀI 1: A a\nNama vàaHà caa háta . a\n“A, diều của Nam bay lên rồi kìa!”\n“A, thích quá!”\nCỦNG CỐ BÀI HỌC\n\n[Ngữ liệu SGK đối chiếu: Bài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 1: A, a]\nBài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 1: A, a\nTRƯỜNG TIỂU HỌC TIẾNG VIỆT LỚP 1 Giáo viên:\nBài 1: A a\nTiết 1\n1 Nhận biết A A A A Nam và Hà ca hát\nTiết 2\n3 Tập viết\n5 Nói Chào hỏi\nDẶN DÒ ❖ ❖",
+    "extractedSgvGuidance": "",
+    "verifiedItems": [
+      "Định danh mã bài TV1_KNTT_T1_B01",
+      "Đúng trang SGK Trang 14 – 15",
+      "Ngữ liệu SGK KNTT trích xuất trực tuyến"
+    ],
+    "unverifiedItems": [
+      "Cổng Hành Trang Số SGV (434) yêu cầu đăng nhập; thầy/cô có thể tải thêm trang SGV vào kho nếu muốn đối chiếu trực tiếp"
+    ],
+    "groundedSources": [
+      {
+        "title": "Hành Trang Số NXBGD (SGK 409) – Bài 1: A, a (Trang 14–15)",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-409"
+      },
+      {
+        "title": "Hành Trang Số NXBGD (SGV 434) – Sách giáo viên Tiếng Việt 1 Tập 1",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-sach-giao-vien-434"
+      },
+      {
+        "title": "Bài giảng Tiếng Việt 1 (Kết nối tri thức với cuộc sống) - Bài 1: A a",
+        "uri": "https://lop1.edu.vn/bai-giang-tieng-viet-1-ket-noi-tri-thuc-voi-cuoc-song-bai-1-a-a-1214/"
+      },
+      {
+        "title": "Bài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 1: A, a",
+        "uri": "https://lop1.edu.vn/bai-giang-tieng-viet-lop-1-sach-ket-noi-tri-thuc-bai-1-a-a-394/"
+      }
+    ],
+    "checkedAt": "2026-11-22T14:29:57.471Z",
+    "dataVersion": "2026.11.2",
+    "reviewStatus": "auto_extracted_pending_review"
+  },
+  "TV1_KNTT_T1_B20": {
+    "lessonId": "TV1_KNTT_T1_B20",
+    "lessonNum": 20,
+    "lessonTitle": "Bài 20: Ôn tập và kể chuyện",
+    "pageRange": "Trang 52 – 53",
+    "dataSourceTier": "live_cross_check",
+    "sgkSourceLabel": "Đối chiếu SGK Tiếng Việt 1 Tập 1 KNTT (Trang 52 – 53)",
+    "sgvSourceLabel": "Liên kết SGV Hành Trang Số (434 – yêu cầu đăng nhập để đọc trực tiếp)",
+    "sgkVerified": true,
+    "sgvVerified": false,
+    "extractedSgkText": "[Ngữ liệu SGK đối chiếu: Bài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 20: Ôn tập và kể chuyện]\nBài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 20: Ôn tập và kể chuyện\nBài 20 Ôn tập và kể chuyện\nTiết 1\nTiết 1 Ôn và khởi động\nBài 20 Ôn tập và kể chuyện\n1 Đọc e ê u o i m me mê mu gh ghi n ne nê nu nh nho nhi nh g gu ng ngo ng gi gie giê giu ngh nghi\no go e ghe ô gô gh ê ghê g ơ gơ u gu i ghi g\no ngo e nghe ô ngô ngh ê nghê ng ơ ngơ u ngu i nghi ng\nnụ cà bỡ ngỡ nhà ga nho nhỏ nghỉ hè ghế gỗ ngủ mơ giá đỗ MẹM ghghé nhnhà bà. Nhà bà ở ngngõ nhnhỏ.\n2 Viết ǯǯǯǯǯǯǯǯǯ ǯǯǯǯǯǯǯǯǯwgừ η ỏ η à bà bà ǯǯǯǯǯǯǯǯǯ\nTiết 2\nCô chủ3 Kểkhông chuyệnbiết quý tình bạn\nCô bé nuôi con vật gì? Cô bé muốn đổi con vật đó lấy con vật nào?\nCô bé đổi gà mái lấy con vật nào?\nThấy chú chó nhỏ xinh xắn, cô bé đã làm gì?\nCuối cùng, có con vật nào ở bên cô bé không? Vì sao?\ný nghĩa câu chuyện Câu chuyện khuyên chúng ta biết yêu quý và trân trọng những thứ mình đang có.",
+    "extractedSgvGuidance": "",
+    "verifiedItems": [
+      "Định danh mã bài TV1_KNTT_T1_B20",
+      "Đúng trang SGK Trang 52 – 53",
+      "Ngữ liệu SGK KNTT trích xuất trực tuyến"
+    ],
+    "unverifiedItems": [
+      "Cổng Hành Trang Số SGV (434) yêu cầu đăng nhập; thầy/cô có thể tải thêm trang SGV vào kho nếu muốn đối chiếu trực tiếp"
+    ],
+    "groundedSources": [
+      {
+        "title": "Hành Trang Số NXBGD (SGK 409) – Bài 20: Ôn tập và kể chuyện (Trang 52–53)",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-409"
+      },
+      {
+        "title": "Hành Trang Số NXBGD (SGV 434) – Sách giáo viên Tiếng Việt 1 Tập 1",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-sach-giao-vien-434"
+      },
+      {
+        "title": "Bài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 20: Ôn tập và kể chuyện",
+        "uri": "https://lop1.edu.vn/bai-giang-tieng-viet-lop-1-sach-ket-noi-tri-thuc-bai-20-on-tap-va-ke-chuyen-413/"
+      }
+    ],
+    "checkedAt": "2026-11-22T17:45:02.763Z",
+    "dataVersion": "2026.11.2",
+    "reviewStatus": "auto_extracted_pending_review"
+  },
+  "TV1_KNTT_T1_B02": {
+    "lessonId": "TV1_KNTT_T1_B02",
+    "lessonNum": 2,
+    "lessonTitle": "Bài 2: B, b",
+    "pageRange": "Trang 16 – 17",
+    "dataSourceTier": "live_cross_check",
+    "sgkSourceLabel": "Đối chiếu SGK Tiếng Việt 1 Tập 1 KNTT (Trang 16 – 17)",
+    "sgvSourceLabel": "Liên kết SGV Hành Trang Số (434 – yêu cầu đăng nhập để đọc trực tiếp)",
+    "sgkVerified": true,
+    "sgvVerified": false,
+    "extractedSgkText": "[Ngữ liệu SGK đối chiếu: Bài giảng Tiếng Việt Lớp 1 (Kết nối tri thức với cuộc sống) - Bài 2: B b `]\nBài giảng Tiếng Việt Lớp 1 (Kết nối tri thức với cuộc sống) - Bài 2: B b `\nBBàà cho bbéé bbúpúp bbêê\nBÀI 2: B b `\n2 Đọc b b a b a ba bà ba bà ba ba\n3 Tô và viết\n5 Nói Gia đình\n\n[Ngữ liệu SGK đối chiếu: Bài giảng Tiếng Việt 1 (Kết nối tri thức với cuộc sống) - Bài 2: B b `]\nBài giảng Tiếng Việt 1 (Kết nối tri thức với cuộc sống) - Bài 2: B b `\nBÀI 2: B b `\nBàB ` cho béb búpb bêb.\nCỦNG CỐ BÀI HỌC\n\n[Ngữ liệu SGK đối chiếu: Bài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 2: B, b]\nBài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 2: B, b\nTIẾNG VIỆT LỚP 1 Giáo viên:\nBài 2: B b `\nTiết 1\n1 Nhận biết Baø cho beù buùp beâ\n2 Đọc b b a b a ba Bà\nba bà ba ba\n2 §äc b b a b a ba bµ ba bµ ba ba\nViết Bảng 11\nTiết 2\n3 Tập viết\n5 Nói Gia đình",
+    "extractedSgvGuidance": "",
+    "verifiedItems": [
+      "Định danh mã bài TV1_KNTT_T1_B02",
+      "Đúng trang SGK Trang 16 – 17",
+      "Ngữ liệu SGK KNTT trích xuất trực tuyến"
+    ],
+    "unverifiedItems": [
+      "Cổng Hành Trang Số SGV (434) yêu cầu đăng nhập; thầy/cô có thể tải thêm trang SGV vào kho nếu muốn đối chiếu trực tiếp"
+    ],
+    "groundedSources": [
+      {
+        "title": "Hành Trang Số NXBGD (SGK 409) – Bài 2: B, b (Trang 16–17)",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-409"
+      },
+      {
+        "title": "Hành Trang Số NXBGD (SGV 434) – Sách giáo viên Tiếng Việt 1 Tập 1",
+        "uri": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/tieng-viet-1-tap-mot-sach-giao-vien-434"
+      },
+      {
+        "title": "Bài giảng Tiếng Việt Lớp 1 (Kết nối tri thức với cuộc sống) - Bài 2: B b `",
+        "uri": "https://lop1.edu.vn/bai-giang-tieng-viet-lop-1-ket-noi-tri-thuc-voi-cuoc-song-bai-2-b-b-2373/"
+      },
+      {
+        "title": "Bài giảng Tiếng Việt 1 (Kết nối tri thức với cuộc sống) - Bài 2: B b `",
+        "uri": "https://lop1.edu.vn/bai-giang-tieng-viet-1-ket-noi-tri-thuc-voi-cuoc-song-bai-2-b-b-1215/"
+      },
+      {
+        "title": "Bài giảng Tiếng Việt Lớp 1 (Sách Kết nối tri thức) - Bài 2: B, b",
+        "uri": "https://lop1.edu.vn/bai-giang-tieng-viet-lop-1-sach-ket-noi-tri-thuc-bai-2-b-b-395/"
+      }
+    ],
+    "checkedAt": "2026-11-30T16:17:24.943Z",
+    "dataVersion": "2026.11.2",
+    "reviewStatus": "auto_extracted_pending_review"
+  }
+}

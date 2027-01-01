@@ -1,0 +1,24 @@
+{
+  "lockedAt": "2026-11-30T15:47:57.693Z",
+  "status": "ĐÃ HOÀN THIỆN – ĐÃ CHỐT & KHÓA BẢO VỆ – GIỮ NGUYÊN",
+  "protectedSubject": "Hoạt động trải nghiệm lớp 1 – Sinh hoạt dưới cờ (SHDC) & 35 tuần SGV (Kết nối tri thức với cuộc sống)",
+  "officialSources": {
+    "sgk": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-hoat-dong-trai-nghiem-1.4698574271",
+    "sgv": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgv-hoat-dong-trai-nghiem-1.4906423147#page=0"
+  },
+  "canonicalActivityRule": "Tiết 1 Sinh hoạt dưới cờ lớp 1 không theo 4 bước CV 2345 thông thường: Tuần 1 (Lễ Khai giảng) gồm 4 hoạt động (Lễ đón HS lớp 1 7 phút → Phần lễ 15 phút → Phần hội 10 phút → Bế mạc lễ khai giảng 3 phút); Tuần 2→35 gồm 4 hoạt động (Nghi lễ chào cờ 5 phút → Nhận xét tuần qua và triển khai nhiệm vụ tuần mới 10 phút → Sinh hoạt theo chủ đề 17 phút viết chi tiết theo kịch bản SGV Hoạt động trải nghiệm 1 KNTT → Tổng kết và tiếp nối 3 phút). Không tự tạo tên lớp/số liệu thi đua; chỉ đưa nội dung Học sinh khuyết tật (HSKT) khi giáo viên yêu cầu trong chatbot; xuất Word đúng chuẩn không chia cột.",
+  "files": [
+    {
+      "path": "server/prompts/hdtnMasterSystemPrompt.ts",
+      "backupFile": "server__prompts__hdtnMasterSystemPrompt.ts.bak",
+      "bytes": 26039,
+      "sha256": "888f41bf1dc18d75be86e4b0eb9f89d8357a8f400342a3e94977700e9032885d"
+    },
+    {
+      "path": "server/prompts/hdtnGrade1SgvPrompt.ts",
+      "backupFile": "server__prompts__hdtnGrade1SgvPrompt.ts.bak",
+      "bytes": 137320,
+      "sha256": "b4ef666ec3001f13efaa27fcfdd5eafb1521faef91af3f3d0184f8e35d31fe75"
+    }
+  ]
+}

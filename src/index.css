@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #eef9e8;
+    color: #14331d;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #effae9;
+}
+::-webkit-scrollbar-thumb {
+  background: #a3d99c;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #65b867;
+}
+
+/* Pedagogical printable document & Vietnamese typography safeguards */
+.printable-document {
+  font-family: 'Times New Roman', 'Liberation Serif', Times, serif !important;
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+  font-feature-settings: normal !important;
+  text-rendering: optimizeLegibility;
+}
+
+.printable-document h1,
+.printable-document h2,
+.printable-document h3,
+.printable-document h4,
+.printable-document p,
+.printable-document span,
+.printable-document li,
+.printable-document strong,
+.printable-document em,
+.printable-document div {
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+}
+
+/* Print styling for lesson plans */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  aside, header, nav, .no-print, .meadow-backdrop-layer, button {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    background: transparent !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .printable-document {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    background: #ffffff !important;
+  }
+}

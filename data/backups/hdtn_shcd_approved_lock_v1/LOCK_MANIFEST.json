@@ -1,0 +1,14 @@
+{
+  "lockedAt": "2026-12-04T09:53:27.912Z",
+  "status": "ĐÃ HOÀN THIỆN – ĐÃ CHỐT & KHÓA BẢO VỆ – GIỮ NGUYÊN",
+  "protectedSubject": "Hoạt động trải nghiệm (Lớp 1–5) – Sinh hoạt chủ đề / Hoạt động giáo dục theo chủ đề (Kết nối tri thức với cuộc sống)",
+  "canonicalActivityRule": "Sinh hoạt chủ đề (HĐGD theo chủ đề) Lớp 1–5 (KNTT): Tiêu đề căn giữa HOẠT ĐỘNG TRẢI NGHIỆM / SINH HOẠT CHỦ ĐỀ: [TÊN BÀI] (1 tiết không ghi TIẾT 1); khung 4 hoạt động CV 2345 (35 phút/tiết) trình bày 1 cột – không bảng 2 cột; từng dòng – GV:, – GV hỏi:, + HS:, – GV chốt:; phân tích lần lượt từng tranh SGK và không tự bịa chi tiết tiêu cực; Bài 2 Lớp 1 (SGK tr. 9) chuẩn 4 hoạt động (4/10/16/5 phút) + 4 tranh; tách riêng các nhiệm vụ độc lập a/b/c có câu chốt riêng; chỉ đưa HSKT hoặc tích hợp khi GV yêu cầu; IV. ĐIỀU CHỈNH SAU TIẾT DẠY đúng 2 dòng chấm thẳng hàng.",
+  "files": [
+    {
+      "path": "server/prompts/hdtnSinhHoatChuDePrompt.ts",
+      "backupFile": "server__prompts__hdtnSinhHoatChuDePrompt.ts.bak",
+      "bytes": 58913,
+      "sha256": "53e64341a54ab63030dc664767c696b32ebe3bfe12ef9b874e8589d7c8e1f7a9"
+    }
+  ]
+}

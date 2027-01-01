@@ -1,0 +1,39 @@
+{
+  "lockedAt": "2026-11-22T15:28:39.707Z",
+  "status": {
+    "tv1_tap_1": "ĐÃ HOÀN THIỆN – GIỮ NGUYÊN",
+    "tv1_tap_2": "ĐÃ HOÀN THIỆN – GIỮ NGUYÊN"
+  },
+  "files": [
+    {
+      "path": "server/prompts/tv1AmVanSystemPrompt.ts",
+      "backupFile": "server__prompts__tv1AmVanSystemPrompt.ts.bak",
+      "bytes": 44040,
+      "sha256": "9f08d5ada1982a2753f76c97a1322c39ddb4f6e83dccef011b3850c4f554b637"
+    },
+    {
+      "path": "server/tv1Tap1HanhTrangSo.ts",
+      "backupFile": "server__tv1Tap1HanhTrangSo.ts.bak",
+      "bytes": 56529,
+      "sha256": "5797c71cba81d5cf779d8b32fc982ae00c80a925c5aad3d4eb82566376716626"
+    },
+    {
+      "path": "server/prompts/tv1Tap2SystemPrompt.ts",
+      "backupFile": "server__prompts__tv1Tap2SystemPrompt.ts.bak",
+      "bytes": 34965,
+      "sha256": "fba5ec6e06e158756897063ddc921d7f989717a1cb3c82bbdd0921404bb8eeca"
+    },
+    {
+      "path": "server/tv1Tap2HanhTrangSo.ts",
+      "backupFile": "server__tv1Tap2HanhTrangSo.ts.bak",
+      "bytes": 46968,
+      "sha256": "1345427be0f97e348e601a4f873179950243e9ce3d614a2e68ca0ab8b87d8c2d"
+    },
+    {
+      "path": "src/utils/tv1RhymeLessonHelper.ts",
+      "backupFile": "src__utils__tv1RhymeLessonHelper.ts.bak",
+      "bytes": 20027,
+      "sha256": "ab4fa66153c43e9c87f4a3aae02461cb65c74d4798a5bccc2f03455f213943e7"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "lockedAt": "2026-11-22T17:51:57.198Z",
+  "status": "ĐÃ HOÀN THIỆN – ĐÃ CHỐT & KHÓA BẢO VỆ – GIỮ NGUYÊN",
+  "protectedSubjects": [
+    "Đạo đức lớp 2",
+    "Tự nhiên và Xã hội lớp 2",
+    "Âm nhạc lớp 2",
+    "Mĩ thuật lớp 2",
+    "Giáo dục thể chất lớp 2"
+  ],
+  "canonicalActivityRule": "4 tên hoạt động chính chuẩn (Mở đầu → Hình thành kiến thức mới → Luyện tập, thực hành → Vận dụng, trải nghiệm), đánh số liên tục từ 1, kèm - GV chốt: sau từng hoạt động chính và từng nhiệm vụ học tập độc lập",
+  "files": [
+    {
+      "path": "server/prompts/grade2FiveSubjectsSystemPrompt.ts",
+      "backupFile": "server__prompts__grade2FiveSubjectsSystemPrompt.ts.bak",
+      "bytes": 32225,
+      "sha256": "4e227599bb94d1c423a4f9a730f4c29735cd68b9548ddf7a28fe02fdd42203c9"
+    },
+    {
+      "path": "server/grade2FiveSubjectsHanhTrangSo.ts",
+      "backupFile": "server__grade2FiveSubjectsHanhTrangSo.ts.bak",
+      "bytes": 62901,
+      "sha256": "0ffc45b3c2c5db9cc3b2577b36e4767ec7c2804dadb9d96a8a8b98a6432be05f"
+    }
+  ]
+}

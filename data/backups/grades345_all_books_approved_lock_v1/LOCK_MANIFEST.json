@@ -1,0 +1,48 @@
+{
+  "lockedAt": "2026-11-25T15:16:58.832Z",
+  "status": "ĐÃ CHỐT & KHÓA BẢO VỆ SHA-256 TOÀN BỘ THƯ VIỆN SÁCH LỚP 1 → LỚP 5 (ĐỦ 100%)",
+  "protectedScope": "Toàn bộ Khối Lớp 3 (23 link SGK/SGV), Khối Lớp 4 (25 link SGK/SGV), Khối Lớp 5 (25 link SGK/SGV) và Bổ sung GDTC 1 / HĐTN 1–2 (5 link) – Bộ Kết nối tri thức với cuộc sống",
+  "counts": {
+    "grade1Links": 20,
+    "grade2Links": 19,
+    "grade2CatalogLinks": 2,
+    "grade3Links": 23,
+    "grade4Links": 25,
+    "grade5Links": 25,
+    "supplementalGrade12Links": 5,
+    "totalLockedGrade345AndSupplementalLinks": 78,
+    "totalAllGradesValidLinks": 112
+  },
+  "files": [
+    {
+      "path": "server/grade3CatalogAndPrompts.ts",
+      "backupFile": "server__grade3CatalogAndPrompts.ts.bak",
+      "bytes": 56347,
+      "sha256": "26afca134fb75ed9b1d48528f2d9c2aa0d10db3e5efe939741b172fe7113db64"
+    },
+    {
+      "path": "server/prompts/grade3SixSubjectsSystemPrompt.ts",
+      "backupFile": "server__prompts__grade3SixSubjectsSystemPrompt.ts.bak",
+      "bytes": 95752,
+      "sha256": "f004cd6dfbbb0b290499d2650cfcea8eb791ecbe31602cf0544b83f861d1cf39"
+    },
+    {
+      "path": "server/grade4CatalogAndPrompts.ts",
+      "backupFile": "server__grade4CatalogAndPrompts.ts.bak",
+      "bytes": 138445,
+      "sha256": "038da84e3399b7f745b627323da1a6c84fbb029fd9019348a2b9876ecc4ea366"
+    },
+    {
+      "path": "server/grade5CatalogAndPrompts.ts",
+      "backupFile": "server__grade5CatalogAndPrompts.ts.bak",
+      "bytes": 98561,
+      "sha256": "91256cf7d5f7f85e586273297f2f5b48095396a222fd3e953d97cb35b47e9980"
+    },
+    {
+      "path": "server/allGradesCatalogLockAndPrompt.ts",
+      "backupFile": "server__allGradesCatalogLockAndPrompt.ts.bak",
+      "bytes": 26919,
+      "sha256": "f4f2e6d75285e9523bea32aad85e7fd62f0a867a077adac8c98b680df0787fac"
+    }
+  ]
+}
